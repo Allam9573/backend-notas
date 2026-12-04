@@ -21,6 +21,14 @@ public class NotaService {
         return this.notaRepository.save(nota);
     }
 
+    public Nota buscarNota(int id) {
+        Optional<Nota> o = this.notaRepository.findById(id);
+        if (o.isPresent()) {
+            return o.get();
+        }
+        return null;
+    }
+
     public List<Nota> listarNotas() {
         return this.notaRepository.findAll();
     }
