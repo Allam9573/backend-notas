@@ -9,6 +9,8 @@
 * [Spring Data JPA](https://docs.spring.io/spring-boot/4.2.0/reference/data/sql.html#data.sql.jpa-and-spring-data)
 
 
+### La finalidad del presente proyecto sera exponer una api para la gestion de notas, y poder ser consumida por un cliente (ej: Frontend en React, aplicacion en React Native, entre otros).
+
 ## Endpoints - Notas
 
 | Método | Ruta | Descripción | Respuesta |
