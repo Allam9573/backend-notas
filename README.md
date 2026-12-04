@@ -20,3 +20,13 @@
 | `GET` | `/api/v1/notas/{id}` | Busca una nota por ID | `200 OK` / `404 Not Found` |
 | `PUT` | `/api/v1/notas/{id}` | Actualiza el contenido de una nota | `200 OK` / `404 Not Found` |
 | `DELETE` | `/api/v1/notas/{id}` | Elimina la nota | `200 OK` / `404 Not Found` |
+
+### Crear nueva nota (`POST /api/v1/notas`)
+
+**Request Body:**
+```json
+{
+  "titulo": "Crear diagrama",
+  "descripcion":"Hacer diagrama de BD",
+  "categoria":"Programacion"
+}
